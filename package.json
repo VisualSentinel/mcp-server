@@ -1,6 +1,6 @@
 {
   "name": "@visualsentinel/mcp-server",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "MCP server for Visual Sentinel website monitoring: catches pages that look broken even when the site is up. Uptime, speed, SSL, DNS, visual and content checks. Five tools need no account; account tools need an API key (every paid plan, trial included).",
   "type": "module",
   "bin": {
