@@ -275,16 +275,14 @@ describe('prompts, resources and version', async () => {
     assert.ok(findResource('visualsentinel://tools').read().includes('vs_ssl_check'));
   });
 
-  it('the plans resource states the current offer (2026-11-09)', () => {
+  it('the plans resource states the current offer (2026-12-25)', () => {
     const plans = findResource('visualsentinel://plans').read();
-    assert.ok(plans.includes('(as of 2026-11-09)'));
+    assert.ok(plans.includes('(as of 2026-12-25)'));
     for (const fact of [
       NO_FREE_PLAN_SENTENCE,
-      'a free first check of its site, then a 10-day free trial of a paid plan or an immediate subscription',
-      'No card is needed for the trial with a work email.',
-      'With a personal email address, you add a card ($0 today, billed on day 11 unless you cancel).',
-      'When a trial without a card ends, monitoring pauses until you subscribe',
-      'One trial per customer.',
+      'Add your first site and 10 free days start, with up to 60 sites and every Business feature. No card needed.',
+      'When they end, nothing is charged and monitoring pauses until you subscribe',
+      'One free trial per person and per company.',
       MONEY_BACK_SENTENCE,
       `API keys come with ${API_KEY_PLANS}.`,
     ]) assert.ok(plans.includes(fact), fact);
@@ -308,7 +306,7 @@ describe('prompts, resources and version', async () => {
     ];
     const files = ['package.json', 'server.json', 'README.md', 'llms-install.md', 'gemini-extension.json', '.claude-plugin/plugin.json', '.cursor-plugin/plugin.json'];
     for (const f of files) texts.push(readFileSync(new URL(`../${f}`, import.meta.url), 'utf8'));
-    const stale = /7-day|card required|(?<!Starter, )Business (and|or) Agency|\$6\b|\$12\b|\$39\b|\$149\b|14-day|\u2014/i;
+    const stale = /7-day|card required|work email|personal email|you add a card|(?<!Starter, )Business (and|or) Agency|\$6\b|\$12\b|\$39\b|\$149\b|14-day|\u2014/i;
     for (const t of texts) assert.ok(!stale.test(t), t.match(stale)?.[0]);
   });
 

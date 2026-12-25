@@ -2,6 +2,12 @@
 
 All notable changes to `@visualsentinel/mcp-server`. Format follows [Keep a Changelog](https://keepachangelog.com/) and the package uses [Semantic Versioning](https://semver.org/).
 
+## [0.2.4] - 2026-12-26
+
+### Fixed
+
+* `visualsentinel://plans` (as of 2026-12-25) states the current offer: the full product free for 10 days, no card for anyone, monitoring pauses when it ends, one free trial per person and per company. It still said that people with a personal email address add a card. A test keeps the old sentences out of every shipped text.
+
 ## [0.2.3] - 2026-11-09
 
 ### Fixed

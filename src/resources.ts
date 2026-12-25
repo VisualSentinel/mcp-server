@@ -17,11 +17,11 @@ export interface ResourceDefinition {
   read: () => string;
 }
 
-const PLANS_AS_OF = '2026-11-09';
+const PLANS_AS_OF = '2026-12-25';
 
 const PLANS = `# Visual Sentinel plans and limits (as of ${PLANS_AS_OF})
 
-Prices and the current list are always at https://visualsentinel.com/pricing. ${NO_FREE_PLAN_SENTENCE} A new workspace gets a free first check of its site, then a 10-day free trial of a paid plan or an immediate subscription. No card is needed for the trial with a work email. With a personal email address, you add a card ($0 today, billed on day 11 unless you cancel). When a trial without a card ends, monitoring pauses until you subscribe; your sites, history and settings are kept. One trial per customer. ${MONEY_BACK_SENTENCE} Workspaces that already had the Free plan keep it.
+Prices and the current list are always at https://visualsentinel.com/pricing. ${NO_FREE_PLAN_SENTENCE} Add your first site and 10 free days start, with up to 60 sites and every Business feature. No card needed. When they end, nothing is charged and monitoring pauses until you subscribe; your sites, history and settings are kept. One free trial per person and per company. You can also subscribe at once. ${MONEY_BACK_SENTENCE} Workspaces that already had the Free plan keep it.
 
 Prices are in US dollars before tax. Yearly costs 10 months of monthly.
 
